@@ -1,5 +1,6 @@
-commit: 7d8648729a7cd3b53f90eb21bc46bfb0c8e90445
-dotnet: 11.0.100
+commit: 73f856a2abc9a948d0ebf956aadc89fdb62ba8c3
+built-from: 73f856a2abc9a948d0ebf956aadc89fdb62ba8c3
+dotnet: 10.0.404
 itransformable: success
 adaptivestorage: success
 layout: success

@@ -1,8 +1,14 @@
   Determining projects to restore...
-  Restored Source/AdaptiveStorage/AdaptiveStorage.1.6.csproj (in 1.56 sec).
+  Restored Source/AdaptiveStorage/AdaptiveStorage.1.6.csproj (in 1.18 sec).
+Source/AdaptiveStorage/InternalDefOf.cs(11,25): warning CA2211: Non-constant fields should not be visible (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2211)
+Source/AdaptiveStorage/ContentLabelStyleDefOf.cs(14,3): warning CA2211: Non-constant fields should not be visible (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2211)
+Source/AdaptiveStorage/ContentLabelStyleDefOf.cs(15,3): warning CA2211: Non-constant fields should not be visible (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2211)
+Source/AdaptiveStorage/ContentLabelStyleDefOf.cs(16,3): warning CA2211: Non-constant fields should not be visible (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2211)
+Source/AdaptiveStorage/InspectStringUtility.cs(45,22): warning CA1859: Change type of parameter 'storedThings' from 'System.Collections.Generic.ICollection<Verse.Thing>' to 'Verse.Thing[]' for improved performance (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1859)
+Source/AdaptiveStorage/StorageRenderer.cs(402,15): warning CA1822: Member 'EnsureDataAtIndexMatches' does not access instance data and can be marked as static (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1822)
   AdaptiveStorage.1.6 -> /tmp/out-1.6/AdaptiveStorageFramework.dll
 
 Build succeeded.
-    0 Warning(s)
+    6 Warning(s)
     0 Error(s)
-Time Elapsed 00:00:04.87
+Time Elapsed 00:00:05.92

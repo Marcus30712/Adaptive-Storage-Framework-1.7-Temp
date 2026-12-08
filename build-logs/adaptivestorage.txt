@@ -1,35 +1,46 @@
   Determining projects to restore...
 Source/AdaptiveStorage/AdaptiveStorage.1.7.csproj : warning NU1701: Package 'RimWorld.MultiplayerAPI 0.5.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0'. This package may not be fully compatible with your project.
-  Restored Source/AdaptiveStorage/AdaptiveStorage.1.7.csproj (in 567 ms).
+  Restored Source/AdaptiveStorage/AdaptiveStorage.1.7.csproj (in 875 ms).
 /home/runner/.nuget/packages/krafs.publicizer/2.3.2/build/Krafs.Publicizer.targets(9,5): warning : Assembly is marked for publicization, but no members were publicized
 Source/AdaptiveStorage/Fishery/Collections/IntFishTable.cs(1260,19): warning CS8769: Nullability of reference types in type of parameter 'value' doesn't match implemented member 'void IDictionary.Add(object key, object? value)' (possibly because of nullability attributes).
 Source/AdaptiveStorage/Fishery/Collections/IntFishTable.cs(179,3): warning CS8769: Nullability of reference types in type of parameter 'value' doesn't match implemented member 'void IDictionary.this[object key].set' (possibly because of nullability attributes).
 Source/AdaptiveStorage/Fishery/FishTranspiler.cs(189,15): warning CS8767: Nullability of reference types in type of parameter 'instruction' of 'bool Container.Equals(CodeInstruction instruction)' doesn't match implicitly implemented member 'bool IEquatable<CodeInstruction>.Equals(CodeInstruction? other)' (possibly because of nullability attributes).
 Source/AdaptiveStorage/Fishery/Pools/PooledList.cs(299,14): warning CS8767: Nullability of reference types in type of parameter 'other' of 'bool PooledList<T>.Equals(List<T> other)' doesn't match implicitly implemented member 'bool IEquatable<List<T>>.Equals(List<T>? other)' (possibly because of nullability attributes).
+Source/AdaptiveStorage/Utility/WorkerClassMaker.cs(17,14): warning CS8600: Converting null literal or possible null value to non-nullable type.
 Source/AdaptiveStorage/Fishery/UtilityF.cs(31,12): warning CS8600: Converting null literal or possible null value to non-nullable type.
 Source/AdaptiveStorage/Fishery/UtilityF.cs(31,12): warning CS8597: Thrown value may be null.
-Source/AdaptiveStorage/Utility/WorkerClassMaker.cs(17,14): warning CS8600: Converting null literal or possible null value to non-nullable type.
 Source/AdaptiveStorage/Fishery/UtilityF.cs(41,19): warning CS8602: Dereference of a possibly null reference.
 Source/AdaptiveStorage/DefEditorWindow.cs(233,15): warning CS8604: Possible null reference argument for parameter 'obj' in 'void Action<object>.Invoke(object obj)'.
+Source/AdaptiveStorage/Fishery/CollectionExtensions.cs(762,23): warning CS9192: Argument 1 should be passed with 'ref' or 'in' keyword
+Source/AdaptiveStorage/Fishery/CollectionExtensions.cs(766,23): warning CS9195: Argument 1 should be passed with the 'in' keyword
 Source/AdaptiveStorage/Fishery/Reflection.cs(360,34): warning CS8602: Dereference of a possibly null reference.
 Source/AdaptiveStorage/Fishery/Reflection.cs(495,28): warning CS8604: Possible null reference argument for parameter 'type' in 'StringBuilder Reflection.AppendType(StringBuilder stringBuilder, Type type)'.
 Source/AdaptiveStorage/Fishery/Reflection.cs(502,6): warning CS8600: Converting null literal or possible null value to non-nullable type.
 Source/AdaptiveStorage/Fishery/Reflection.cs(502,6): warning CS8603: Possible null reference return.
-Source/AdaptiveStorage/Fishery/Pools/PooledStringBuilderHandler.cs(24,20): warning CS8604: Possible null reference argument for parameter 'value' in 'void CollectionExtensions.Add(List<char> list, string value)'.
+Source/AdaptiveStorage/Utility/Exposable.cs(28,39): warning CS8603: Possible null reference return.
 Source/AdaptiveStorage/Fishery/Reflection.cs(534,36): warning CS8600: Converting null literal or possible null value to non-nullable type.
 Source/AdaptiveStorage/Fishery/Reflection.cs(534,36): warning CS8603: Possible null reference return.
-Source/AdaptiveStorage/Fishery/CollectionExtensions.cs(751,23): warning CS9192: Argument 1 should be passed with 'ref' or 'in' keyword
-Source/AdaptiveStorage/Fishery/CollectionExtensions.cs(755,23): warning CS9195: Argument 1 should be passed with the 'in' keyword
-Source/AdaptiveStorage/ModCompatibility/ActiveMods.cs(46,8): warning CS8602: Dereference of a possibly null reference.
+Source/AdaptiveStorage/Utility/CellData.cs(32,52): warning CS8602: Dereference of a possibly null reference.
+Source/AdaptiveStorage/Fishery/Pools/PooledStringBuilderHandler.cs(24,20): warning CS8604: Possible null reference argument for parameter 'value' in 'void CollectionExtensions.Add(List<char> list, string value)'.
 Source/AdaptiveStorage/StorageGraphicData.cs(54,47): warning CS8600: Converting null literal or possible null value to non-nullable type.
 Source/AdaptiveStorage/StorageGraphicData.cs(69,43): warning CS8600: Converting null literal or possible null value to non-nullable type.
-Source/AdaptiveStorage/Utility/CellData.cs(32,52): warning CS8602: Dereference of a possibly null reference.
-Source/AdaptiveStorage/Utility/Exposable.cs(28,39): warning CS8603: Possible null reference return.
+Source/AdaptiveStorage/ModCompatibility/ActiveMods.cs(46,8): warning CS8602: Dereference of a possibly null reference.
 Source/AdaptiveStorage/Utility/CellTable.cs(225,39): warning CS8603: Possible null reference return.
 Source/AdaptiveStorage/StorageRenderer.cs(803,14): warning CS8604: Possible null reference argument for parameter 'array' in 'void Array.Fill<Color>(Color[] array, Color value)'.
+Source/AdaptiveStorage/InternalDefOf.cs(11,25): warning CA2211: Non-constant fields should not be visible (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2211)
+Source/AdaptiveStorage/ContentLabelStyleDefOf.cs(14,3): warning CA2211: Non-constant fields should not be visible (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2211)
+Source/AdaptiveStorage/ContentLabelStyleDefOf.cs(15,3): warning CA2211: Non-constant fields should not be visible (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2211)
+Source/AdaptiveStorage/ContentLabelStyleDefOf.cs(16,3): warning CA2211: Non-constant fields should not be visible (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2211)
+Source/AdaptiveStorage/DefEditorWindow.cs(475,28): warning CA2263: Prefer the generic overload 'System.Enum.GetValues<TEnum>()' instead of 'System.Enum.GetValues(System.Type)' (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2263)
+Source/AdaptiveStorage/InspectStringUtility.cs(45,22): warning CA1859: Change type of parameter 'storedThings' from 'System.Collections.Generic.ICollection<Verse.Thing>' to 'Verse.Thing[]' for improved performance (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1859)
+Source/AdaptiveStorage/ModCompatibility/ReflectionUtility.cs(32,9): warning CA2263: Prefer the generic overload 'System.Reflection.MethodInfo.CreateDelegate<T>()' instead of 'System.Reflection.MethodInfo.CreateDelegate(System.Type)' (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2263)
+Source/AdaptiveStorage/ModCompatibility/ReflectionUtility.cs(35,9): warning CA2263: Prefer the generic overload 'System.Reflection.MethodInfo.CreateDelegate<T>(object?)' instead of 'System.Reflection.MethodInfo.CreateDelegate(System.Type, object?)' (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2263)
+Source/AdaptiveStorage/ModCompatibility/ReflectionUtility.cs(38,9): warning CA2263: Prefer the generic overload 'System.Reflection.MethodInfo.CreateDelegate<T>()' instead of 'System.Reflection.MethodInfo.CreateDelegate(System.Type)' (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2263)
+Source/AdaptiveStorage/ModCompatibility/ReflectionUtility.cs(41,9): warning CA2263: Prefer the generic overload 'System.Reflection.MethodInfo.CreateDelegate<T>(object?)' instead of 'System.Reflection.MethodInfo.CreateDelegate(System.Type, object?)' (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2263)
+Source/AdaptiveStorage/StorageRenderer.cs(402,15): warning CA1822: Member 'EnsureDataAtIndexMatches' does not access instance data and can be marked as static (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1822)
   AdaptiveStorage.1.7 -> 1.7/Assemblies/AdaptiveStorageFramework.dll
 
 Build succeeded.
-    29 Warning(s)
+    40 Warning(s)
     0 Error(s)
-Time Elapsed 00:00:05.19
+Time Elapsed 00:00:06.80
