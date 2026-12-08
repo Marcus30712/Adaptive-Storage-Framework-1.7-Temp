@@ -1,7 +1,10 @@
 // RimWorld 1.7 temporary fork: compile-time test, never part of the shipped DLL.
 // Harmony 3.0 rejects patches whose __instance/__result types do not match the
 // patched method. Each line below only compiles if the 1.7 game method still has
-// exactly the return type (and the parameter names) the patch next to it expects.
+// exactly the return type the patch next to it expects, and a parameter of the
+// expected name that accepts the patch's argument type. It does not prove that
+// Harmony accepts the patch: declaring type, exact parameter types and overloads
+// are not checked.
 // Built by CI with ASF_SIGNATURE_CHECKS defined; see .github/workflows/build-1.7.yml.
 
 #if V1_7 && ASF_SIGNATURE_CHECKS
@@ -42,8 +45,11 @@ file static class Net10SignatureChecks
 	}
 
 	private static void ParameterNames(ListerMergeables mergeables, SpecialThingFilterWorker_Vegetarian vegetarian,
-		Thing thing)
+		SectionLayer_ThingsGeneral sectionLayer, OverlayDrawer overlayDrawer, Thing thing)
 	{
+		// HideStoredThingsFromSectionLayerAndOverlayDrawer
+		sectionLayer.TakePrintFrom(t: thing);
+		overlayDrawer.RenderForbiddenOverlay(t: thing);
 		// AutomaticallyOpenTab, NotifyItemStackChanged, FixVanillaVegetarianFilter
 		SelectionDrawer.Notify_Selected(t: (object)thing);
 		mergeables.Notify_ThingStackChanged(t: thing);

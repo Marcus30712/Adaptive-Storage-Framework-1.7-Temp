@@ -154,9 +154,16 @@ public static class CollectionExtensions
 
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
 	public static unsafe void UnsafeBlockCopy<T>(ref T source, ref T destination, int count)
+#if V1_7
+		// RimWorld 1.7 runs on a moving, generational GC: a raw byte copy of object references skips the
+		// GC write barrier. Span.CopyTo keeps it for reference types and is still a memmove for unmanaged T.
+		=> System.Runtime.InteropServices.MemoryMarshal.CreateReadOnlySpan(ref source, count)
+			.CopyTo(System.Runtime.InteropServices.MemoryMarshal.CreateSpan(ref destination, count));
+#else
 		=> Unsafe.CopyBlock(ref Unsafe.As<T, byte>(ref destination),
 			ref Unsafe.As<T, byte>(ref source),
 			(uint)((nint)sizeof(T) * count));
+#endif
 
 	/// <summary>
 	/// Returns a list's internal _items array. Keep in mind list.Version() needs to change every time items are
@@ -280,8 +287,12 @@ public static class CollectionExtensions
 		if (source._size == 0)
 			return destination;
 
+#if V1_7
+		UnsafeBlockCopy(ref source._items[0], ref destination._items[0], source._size);
+#else
 		Unsafe.CopyBlock(ref Unsafe.As<T, byte>(ref destination._items[0]),
 			ref Unsafe.As<T, byte>(ref source._items[0]), (uint)(source._size * sizeof(T)));
+#endif
 
 		destination._size = source._size;
 

@@ -14,5 +14,6 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5028" />
+		<PackageReference Update="Krafs.Publicizer" Version="2.3.2" />
 	</ItemGroup>
 </Project>
