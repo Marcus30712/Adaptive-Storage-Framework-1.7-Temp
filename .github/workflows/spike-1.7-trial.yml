@@ -1,0 +1,56 @@
+# THROWAWAY SPIKE: checks whether a RimWorld 1.7 build is possible on GitHub
+# and writes the results back to this branch under spike-logs/.
+name: spike-1.7-trial-build
+on:
+  push:
+    branches: [ "spike/1.7-trial-build" ]
+    paths-ignore: [ "spike-logs/**" ]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - name: Package versions available
+        run: |
+          mkdir -p spike-logs
+          for p in krafs.rimworld.ref lib.harmony rimworld.multiplayerapi krafs.publicizer; do
+            echo "== $p" >> spike-logs/packages.txt
+            curl -s "https://api.nuget.org/v3-flatcontainer/$p/index.json" | tr ',' '\n' | tail -15 >> spike-logs/packages.txt || true
+            echo >> spike-logs/packages.txt
+          done
+          dotnet --version >> spike-logs/packages.txt
+      - name: Build ITransformable
+        continue-on-error: true
+        run: dotnet build Source/ITransformable/ITransformable.1.7.csproj -c Release -v:minimal -clp:NoSummary 2>&1 | tee spike-logs/build-itransformable.txt
+      - name: Build AdaptiveStorage
+        continue-on-error: true
+        run: dotnet build Source/AdaptiveStorage/AdaptiveStorage.1.7.csproj -c Release -v:minimal -clp:NoSummary 2>&1 | tee spike-logs/build-adaptivestorage.txt
+      - name: Summaries
+        if: always()
+        run: |
+          {
+            echo "== error codes (count)"
+            grep -ohE 'error [A-Z]+[0-9]+' spike-logs/build-*.txt | sort | uniq -c | sort -rn || true
+            echo "== unique errors"
+            grep -hE 'error [A-Z]+[0-9]+' spike-logs/build-*.txt | sed -E 's/ \[[^]]*\]$//' | sort -u | wc -l
+            echo "== reference package contents"
+            find ~/.nuget/packages/krafs.rimworld.ref ~/.nuget/packages/lib.harmony -name '*.dll' 2>/dev/null | sed "s|$HOME/.nuget/packages/||" | head -200
+            echo "== built files"
+            ls -la 1.7/Assemblies 2>/dev/null || echo "none"
+          } > spike-logs/summary.txt
+          # keep logs small enough to read
+          for f in spike-logs/build-*.txt; do sed -E 's/ \[[^]]*\]$//' "$f" | sort -u | head -3000 > "$f.tmp" && mv "$f.tmp" "$f"; done
+      - name: Save logs to branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f spike-logs
+          git commit -m "spike: trial build logs" || exit 0
+          git push
