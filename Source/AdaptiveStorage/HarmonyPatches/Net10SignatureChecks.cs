@@ -37,8 +37,8 @@ file static class Net10SignatureChecks
 			= Of(ThingSelectionUtility.MultiSelectableThingsInScreenRectDistinct(default(Rect)));
 		// ThingDefStatDrawEntries
 		Exact<IEnumerable<StatDrawEntry>> stats = Of(def.SpecialDisplayStats(req: req));
-		// AdjustThingTemperature (deliberately wrong on the first run to prove the check can fail)
-		Exact<int> temperature = Of(thing.AmbientTemperature);
+		// AdjustThingTemperature
+		Exact<float> temperature = Of(thing.AmbientTemperature);
 	}
 
 	private static void ParameterNames(ListerMergeables mergeables, SpecialThingFilterWorker_Vegetarian vegetarian,
