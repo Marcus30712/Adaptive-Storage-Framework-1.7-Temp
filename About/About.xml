@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>Adaptive Storage Framework</name>
+	<name>Adaptive Storage Framework (1.7 Temp)</name>
 
 	<authors>
 		<li>Soul</li>
@@ -12,7 +12,9 @@
 
 	<modIconPath IgnoreIfNoMatchingField="True">AdaptiveStorageFramework/ModIcon</modIconPath>
 
-	<description>Adaptive Storage Framework contains various features to allow modders to better shape the way they want to make and change their own storage mods. It has added functionalities to change graphics depending on contents, tweak how items get displayed, how many graphics get displayed, how they get colored, how to display text and so on. A couple other features like more fine grained storage capacity control and temperature controls are included too.
+	<description>Unofficial temporary RimWorld 1.7 build of Adaptive Storage Framework. Do not enable together with the original. Original: https://github.com/bbradson/Adaptive-Storage-Framework
+
+Adaptive Storage Framework contains various features to allow modders to better shape the way they want to make and change their own storage mods. It has added functionalities to change graphics depending on contents, tweak how items get displayed, how many graphics get displayed, how they get colored, how to display text and so on. A couple other features like more fine grained storage capacity control and temperature controls are included too.
 
 Visible to users, the framework itself always adds a contents tab, a group tab for buildings in a storage group and enhances selection behaviour for storage buildings.</description>
 
@@ -20,6 +22,7 @@ Visible to users, the framework itself always adds a contents tab, a group tab f
 		<li>1.4</li>
 		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 
 	<loadBefore>
