@@ -1,0 +1,87 @@
+# Builds the RimWorld 1.7 assemblies of this temporary fork and commits the
+# resulting DLLs and build logs back to the branch, so the repository can be
+# downloaded as a ready-to-use mod.
+name: build-1.7
+on:
+  push:
+    branches: [ "main", "port/1.7" ]
+    paths-ignore:
+      - "build-logs/**"
+      - "1.7/Assemblies/**"
+      - "docs/**"
+      - "README.md"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-1.7-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - name: Build ITransformable (1.7)
+        id: itransformable
+        continue-on-error: true
+        run: |
+          mkdir -p build-logs
+          set -o pipefail
+          dotnet build Source/ITransformable/ITransformable.1.7.csproj -c Release -v:minimal 2>&1 | tee /tmp/itransformable.raw
+      - name: Build AdaptiveStorage (1.7)
+        id: adaptivestorage
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          dotnet build Source/AdaptiveStorage/AdaptiveStorage.1.7.csproj -c Release -v:minimal 2>&1 | tee /tmp/adaptivestorage.raw
+      - name: Layout check
+        id: layout
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          bash tools/check-1.7-layout.sh 2>&1 | tee /tmp/layout.txt
+      - name: Write logs
+        if: always()
+        run: |
+          mkdir -p build-logs
+          clean() { sed -E "s#$GITHUB_WORKSPACE/##g; s# \[[^]]*\]\$##" "$1" | awk '!seen[$0]++' | head -4000; }
+          for n in itransformable adaptivestorage; do
+            [ -f /tmp/$n.raw ] && clean /tmp/$n.raw > build-logs/$n.txt || echo "no output" > build-logs/$n.txt
+          done
+          {
+            echo "commit: $GITHUB_SHA"
+            echo "dotnet: $(dotnet --version)"
+            echo "itransformable: ${{ steps.itransformable.outcome }}"
+            echo "adaptivestorage: ${{ steps.adaptivestorage.outcome }}"
+            echo "layout: ${{ steps.layout.outcome }}"
+            echo "== error codes (count, de-duplicated lines)"
+            grep -ohE 'error [A-Z]+[0-9]+' build-logs/itransformable.txt build-logs/adaptivestorage.txt | sort | uniq -c | sort -rn || true
+            echo "== restored packages"
+            for p in krafs.rimworld.ref lib.harmony rimworld.multiplayerapi krafs.publicizer polysharp; do
+              for d in ~/.nuget/packages/$p/*/; do [ -d "$d" ] && echo "$p/$(basename "$d")"; done
+            done
+            echo "== layout check"
+            cat /tmp/layout.txt 2>/dev/null || echo "not run"
+            echo "== 1.7/Assemblies"
+            ls 1.7/Assemblies 2>/dev/null
+          } > build-logs/summary.txt
+      - name: Commit build output
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f build-logs
+          git add -f 1.7/Assemblies/*.dll
+          git commit -m "ci: build 1.7 [skip ci]" || exit 0
+          git push
+      - name: Fail if anything failed
+        if: always()
+        run: |
+          [ "${{ steps.itransformable.outcome }}" = "success" ] && \
+          [ "${{ steps.adaptivestorage.outcome }}" = "success" ] && \
+          [ "${{ steps.layout.outcome }}" = "success" ]

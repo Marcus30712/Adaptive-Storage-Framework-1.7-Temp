@@ -3,6 +3,10 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.33209.295
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AdaptiveStorage/AdaptiveStorage.1.7", "AdaptiveStorage\AdaptiveStorage.1.7.csproj", "{7B1E0A54-3C7D-4E0B-9A6E-17A0C5D21701}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ITransformable/ITransformable.1.7", "ITransformable\ITransformable.1.7.csproj", "{2D9C4F18-6A35-4B7C-8E52-17B0D6E31702}"
+EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AdaptiveStorage/AdaptiveStorage.1.6", "AdaptiveStorage\AdaptiveStorage.1.6.csproj", "{C86B8F75-1B6F-4F67-9305-2732168A938C}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AdaptiveStorage/AdaptiveStorage.1.5", "AdaptiveStorage/AdaptiveStorage.1.5.csproj", "{C0F52CB9-6857-4033-BAD6-62B410ADF253}"
@@ -45,6 +49,14 @@ Global
 		{C86B8F75-1B6F-4F67-9305-2732168A938C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C86B8F75-1B6F-4F67-9305-2732168A938C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C86B8F75-1B6F-4F67-9305-2732168A938C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D9C4F18-6A35-4B7C-8E52-17B0D6E31702}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D9C4F18-6A35-4B7C-8E52-17B0D6E31702}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D9C4F18-6A35-4B7C-8E52-17B0D6E31702}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D9C4F18-6A35-4B7C-8E52-17B0D6E31702}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B1E0A54-3C7D-4E0B-9A6E-17A0C5D21701}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B1E0A54-3C7D-4E0B-9A6E-17A0C5D21701}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B1E0A54-3C7D-4E0B-9A6E-17A0C5D21701}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B1E0A54-3C7D-4E0B-9A6E-17A0C5D21701}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
