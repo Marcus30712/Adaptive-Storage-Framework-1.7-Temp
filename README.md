@@ -10,7 +10,7 @@
   1. 원본 Adaptive Storage Framework 구독을 해제하거나 모드 목록에서 끕니다. Unsubscribe from or disable the original.
   2. 이 저장소에서 `Code` → `Download ZIP`으로 받습니다. Download this repository as a ZIP.
   3. 압축을 풀어 폴더째 RimWorld의 `Mods` 폴더에 넣고 게임에서 켭니다. Extract it into RimWorld's `Mods` folder and enable it.
-- **원본과 다른 점 / Changes from the original:** `1.7` 폴더 추가, 본체 DLL 2개를 .NET 10 / Harmony 3.0 기준으로 재빌드. 1.4~1.6 폴더는 원본과 같습니다. 자세한 내용은 [수정 기록](docs/superpowers/plans/2026-12-08-1.7-fix-ledger.md), [Harmony 패치 대조표](docs/superpowers/plans/2026-12-08-harmony3-audit.md). A `1.7` folder with the two main assemblies rebuilt for .NET 10 and Harmony 3.0; the 1.4-1.6 folders are identical to the original.
+- **원본과 다른 점 / Changes from the original:** `1.7` 폴더 추가, 본체 DLL 2개를 .NET 10 / Harmony 3.0.0-rc.10(시험판) 기준으로 재빌드. 1.4~1.6 폴더는 원본과 같습니다. 자세한 내용은 [수정 기록](docs/superpowers/plans/2026-12-08-1.7-fix-ledger.md), [Harmony 패치 대조표](docs/superpowers/plans/2026-12-08-harmony3-audit.md). A `1.7` folder with the two main assemblies rebuilt for .NET 10 and Harmony 3.0.0-rc.10 (a release candidate); the 1.4-1.6 folders are identical to the original.
 - **문제 신고 / Issues:** 이 포크의 문제는 원작자에게 신고하지 말고 이 저장소의 Issues에 올려 주세요. Please report problems with this fork here, not to the original authors.
 
 ---

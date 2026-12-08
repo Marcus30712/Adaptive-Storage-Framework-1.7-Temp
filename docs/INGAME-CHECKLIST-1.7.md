@@ -19,6 +19,8 @@
 | 11 | 저장 건물을 분해해 옮긴 뒤 다시 설치해도 내용물이 유지된다 | `EnablePackingOnMinify` 트랜스파일러 | |
 | 12 | 저장 후 불러오기가 된다 | | |
 | 13 | 1.6에서 만든 세이브를 불러올 수 있다 | `SaveGameCompatibility` | |
-| 14 | 30분 이상 플레이한 뒤 `Player.log`에 `AdaptiveStorage` 또는 `adaptive.storage.framework`가 들어간 오류가 없다 | | |
+| 14 | 로드 중 XML 패치 오류가 없다 | 소스 없이 복사한 DLL (`CopyOperation`, `PatchOperationSet`, `PatchOperationTryAdd`, `PostInheritanceOperation`, `DefNameLink`, `SaveGameCompatibility`) | |
+| 15 | 물건이 많은 정착지에서 대량 운반을 포함해 2시간 이상 플레이해도 튕김이나 저장 내용물 이상이 없다 | 참조 배열 복사(수정 기록 9번), `List` 내부 필드 접근 | |
+| 16 | 30분 이상 플레이한 뒤 `Player.log`에 `AdaptiveStorage` 또는 `adaptive.storage.framework`가 들어간 오류가 없다 | | |
 
 모든 항목이 O이면 README의 "게임 내 확인 상태"를 확인한 날짜와 게임 버전으로 바꾼다.
