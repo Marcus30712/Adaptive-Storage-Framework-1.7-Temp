@@ -1,10 +1,12 @@
-commit: 26bae3bc2d8714163cfef150d28c898a43a59924
+commit: 355e4be7e915980a38460587e335fc9335fe7cce
 dotnet: 11.0.100
 itransformable: success
 adaptivestorage: success
 layout: success
 regression-1.6: success
+signature-check: failure
 == error codes (count, de-duplicated lines)
+      1 error CS0029
 == restored packages
 krafs.rimworld.ref/1.6.4871
 krafs.rimworld.ref/1.7.5028
