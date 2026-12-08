@@ -1,11 +1,13 @@
-commit: 7c129a418d68454f895c093c57fa8dab8b991525
+commit: 996579d7626ca2862e372a9f3c24a5b9c392b405
 dotnet: 11.0.100
 itransformable: success
 adaptivestorage: failure
 layout: failure
 == error codes (count, de-duplicated lines)
-      8 error CS0246
-      2 error CS0103
+     98 error CS1061
+      4 error CS1501
+      4 error CS0103
+      1 error CS0117
 == restored packages
 krafs.rimworld.ref/1.7.5028
 lib.harmony/3.0.0-rc.10

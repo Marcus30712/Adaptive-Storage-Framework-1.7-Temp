@@ -1,9 +1,9 @@
   Determining projects to restore...
-  Restored Source/ITransformable/ITransformable.1.7.csproj (in 729 ms).
+  Restored Source/ITransformable/ITransformable.1.7.csproj (in 716 ms).
 /home/runner/.nuget/packages/krafs.publicizer/2.3.2/build/Krafs.Publicizer.targets(9,5): warning : Assembly is marked for publicization, but no members were publicized
   ITransformable.1.7 -> 1.7/Assemblies/1ITransformable.dll
 
 Build succeeded.
     1 Warning(s)
     0 Error(s)
-Time Elapsed 00:00:06.62
+Time Elapsed 00:00:07.86
