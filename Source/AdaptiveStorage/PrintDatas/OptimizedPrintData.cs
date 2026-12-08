@@ -165,8 +165,14 @@ public class OptimizedPrintData : PrintData
 
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
 	private void Draw(ref Matrix4x4 matrix)
+#if V1_7
+		// the Unity-internal entry point does not exist on the 1.7 engine; the public overload
+		// uses the same defaults (shadows on, receive shadows, blend probes)
+		=> Graphics.DrawMesh(_mesh, matrix, Material, 0);
+#else
 		=> Graphics.Internal_DrawMesh_Injected(_mesh, 0, ref matrix, Material, 0, null, null,
 			ShadowCastingMode.On, true, null, LightProbeUsage.BlendProbes, null);
+#endif
 
 	public override void NotifyMaterialPossiblyChanged()
 	{
