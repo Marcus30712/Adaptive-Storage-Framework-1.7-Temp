@@ -1,13 +1,17 @@
-commit: a10dffa4e5cd50364a9728c4ee0bd0082d171de3
+commit: 26bae3bc2d8714163cfef150d28c898a43a59924
 dotnet: 11.0.100
 itransformable: success
 adaptivestorage: success
 layout: success
+regression-1.6: success
 == error codes (count, de-duplicated lines)
 == restored packages
+krafs.rimworld.ref/1.6.4871
 krafs.rimworld.ref/1.7.5028
+lib.harmony/2.3.6
 lib.harmony/3.0.0-rc.10
 rimworld.multiplayerapi/0.5.0
+rimworld.multiplayerapi/0.6.0
 krafs.publicizer/2.3.2
 polysharp/1.17.1
 == layout check
