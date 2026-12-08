@@ -1,0 +1,23 @@
+  Determining projects to restore...
+Source/AdaptiveStorage/AdaptiveStorage.1.7.csproj : warning NU1701: Package 'RimWorld.MultiplayerAPI 0.5.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0'. This package may not be fully compatible with your project.
+  Restored Source/AdaptiveStorage/AdaptiveStorage.1.7.csproj (in 718 ms).
+/home/runner/.nuget/packages/krafs.publicizer/2.3.2/build/Krafs.Publicizer.targets(9,5): warning : Assembly is marked for publicization, but no members were publicized
+Source/AdaptiveStorage/Fishery/Collections/IntFishTable.cs(1260,19): warning CS8769: Nullability of reference types in type of parameter 'value' doesn't match implemented member 'void IDictionary.Add(object key, object? value)' (possibly because of nullability attributes).
+Source/AdaptiveStorage/Fishery/Collections/IntFishTable.cs(179,3): warning CS8769: Nullability of reference types in type of parameter 'value' doesn't match implemented member 'void IDictionary.this[object key].set' (possibly because of nullability attributes).
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(121,17): error CS0246: The type or namespace name 'StringBuilder' could not be found (are you missing a using directive or an assembly reference?)
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(126,17): error CS0246: The type or namespace name 'StringBuilder' could not be found (are you missing a using directive or an assembly reference?)
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(240,17): error CS0246: The type or namespace name 'StringBuilder' could not be found (are you missing a using directive or an assembly reference?)
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(245,17): error CS0246: The type or namespace name 'StringBuilder' could not be found (are you missing a using directive or an assembly reference?)
+Source/AdaptiveStorage/Fishery/Pools/PooledList.cs(299,14): warning CS8767: Nullability of reference types in type of parameter 'other' of 'bool PooledList<T>.Equals(List<T> other)' doesn't match implicitly implemented member 'bool IEquatable<List<T>>.Equals(List<T>? other)' (possibly because of nullability attributes).
+Source/AdaptiveStorage/Fishery/FishTranspiler.cs(189,15): warning CS8767: Nullability of reference types in type of parameter 'instruction' of 'bool Container.Equals(CodeInstruction instruction)' doesn't match implicitly implemented member 'bool IEquatable<CodeInstruction>.Equals(CodeInstruction? other)' (possibly because of nullability attributes).
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(114,6): error CS0246: The type or namespace name 'EditorBrowsableAttribute' could not be found (are you missing a using directive or an assembly reference?)
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(114,6): error CS0246: The type or namespace name 'EditorBrowsable' could not be found (are you missing a using directive or an assembly reference?)
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(114,22): error CS0103: The name 'EditorBrowsableState' does not exist in the current context
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(233,6): error CS0246: The type or namespace name 'EditorBrowsableAttribute' could not be found (are you missing a using directive or an assembly reference?)
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(233,6): error CS0246: The type or namespace name 'EditorBrowsable' could not be found (are you missing a using directive or an assembly reference?)
+Source/AdaptiveStorage/Fishery/Diagnostics/Guard.Boolean.cs(233,22): error CS0103: The name 'EditorBrowsableState' does not exist in the current context
+
+Build FAILED.
+    7 Warning(s)
+    10 Error(s)
+Time Elapsed 00:00:02.53
