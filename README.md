@@ -1,3 +1,22 @@
+# Adaptive Storage Framework (1.7 Temp)
+
+> **비공식 임시 포크입니다 / Unofficial temporary fork.**
+> RimWorld 1.7용으로 다시 빌드한 [Adaptive Storage Framework](https://github.com/bbradson/Adaptive-Storage-Framework)입니다. **원본과 동시에 켜지 마세요.** 모드 ID가 원본과 같습니다.
+> This is Adaptive Storage Framework rebuilt for RimWorld 1.7. **Do not enable it together with the original**: both use the same package ID.
+
+- **원본 / Original:** https://github.com/bbradson/Adaptive-Storage-Framework (Soul, Phaneron, Bradson, MIT). 원작자의 정식 1.7판이 나오면 이 저장소는 내립니다. This repository will be retired once the authors release their own 1.7 update.
+- **게임 내 확인 상태 / In-game status: 미확인 (not yet tested in game).** 빌드와 자동 점검만 통과했습니다. 확인 항목은 [docs/INGAME-CHECKLIST-1.7.md](docs/INGAME-CHECKLIST-1.7.md). Only the build and automated checks have passed so far.
+- **설치 / Install:**
+  1. 원본 Adaptive Storage Framework 구독을 해제하거나 모드 목록에서 끕니다. Unsubscribe from or disable the original.
+  2. 이 저장소에서 `Code` → `Download ZIP`으로 받습니다. Download this repository as a ZIP.
+  3. 압축을 풀어 폴더째 RimWorld의 `Mods` 폴더에 넣고 게임에서 켭니다. Extract it into RimWorld's `Mods` folder and enable it.
+- **원본과 다른 점 / Changes from the original:** `1.7` 폴더 추가, 본체 DLL 2개를 .NET 10 / Harmony 3.0 기준으로 재빌드. 1.4~1.6 폴더는 원본과 같습니다. 자세한 내용은 [수정 기록](docs/superpowers/plans/2026-12-08-1.7-fix-ledger.md), [Harmony 패치 대조표](docs/superpowers/plans/2026-12-08-harmony3-audit.md). A `1.7` folder with the two main assemblies rebuilt for .NET 10 and Harmony 3.0; the 1.4-1.6 folders are identical to the original.
+- **문제 신고 / Issues:** 이 포크의 문제는 원작자에게 신고하지 말고 이 저장소의 Issues에 올려 주세요. Please report problems with this fork here, not to the original authors.
+
+---
+
+아래는 원본 README입니다. / Original README follows.
+
 # Adaptive Storage Framework
 ![](About/Preview.png?raw=true)  
   
