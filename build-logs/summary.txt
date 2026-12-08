@@ -1,13 +1,9 @@
-commit: 996579d7626ca2862e372a9f3c24a5b9c392b405
+commit: a10dffa4e5cd50364a9728c4ee0bd0082d171de3
 dotnet: 11.0.100
 itransformable: success
-adaptivestorage: failure
-layout: failure
+adaptivestorage: success
+layout: success
 == error codes (count, de-duplicated lines)
-     98 error CS1061
-      4 error CS1501
-      4 error CS0103
-      1 error CS0117
 == restored packages
 krafs.rimworld.ref/1.7.5028
 lib.harmony/3.0.0-rc.10
@@ -15,10 +11,11 @@ rimworld.multiplayerapi/0.5.0
 krafs.publicizer/2.3.2
 polysharp/1.17.1
 == layout check
-FAIL: 1.7/Assemblies/AdaptiveStorageFramework.dll is missing
+OK
 == 1.7/Assemblies
 0MultiplayerAPI.dll
 1ITransformable.dll
+AdaptiveStorageFramework.dll
 CopyOperation.dll
 DefNameLink.dll
 GeneratorOperation.dll
