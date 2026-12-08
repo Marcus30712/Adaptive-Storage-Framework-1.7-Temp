@@ -1,0 +1,9 @@
+
+    0 Error(s)
+    1 Warning(s)
+  Determining projects to restore...
+  ITransformable.1.7 -> /home/runner/work/Adaptive-Storage-Framework-1.7-Temp/Adaptive-Storage-Framework-1.7-Temp/1.7/Assemblies/1ITransformable.dll
+  Restored /home/runner/work/Adaptive-Storage-Framework-1.7-Temp/Adaptive-Storage-Framework-1.7-Temp/Source/ITransformable/ITransformable.1.7.csproj (in 1.42 sec).
+/home/runner/.nuget/packages/krafs.publicizer/2.3.2/build/Krafs.Publicizer.targets(9,5): warning : Assembly is marked for publicization, but no members were publicized
+Build succeeded.
+Time Elapsed 00:00:09.67

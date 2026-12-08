@@ -1,0 +1,93 @@
+== error codes (count)
+     16 error CS0246
+      4 error CS0103
+== unique errors
+10
+== reference package contents
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Waylith.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/System.Configuration.ConfigurationManager.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Core.Strings.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Logging.Configuration.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/UnityStubs.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/com.rlabrecque.steamworks.net.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Gli.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Primitives.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Vulkan.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/RimWorldWaylith.PrepatcherCompat.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/System.Runtime.Serialization.Formatters.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.ObjectPool.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Waylith.AssetBake.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Core.Numerics.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/NAudio.Core.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/AssetsTools.NET.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/AssetRipper.TextureDecoder.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/OggVorbisEncoder.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Gltf.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Vulkan.Abstractions.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Configuration.Binder.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Interop.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Fmod5Sharp.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Configuration.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Logging.Abstractions.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Core.Package.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Vulkan.Vma.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Stb.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/System.Security.Permissions.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/RimWorld.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Bcl.Memory.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Waylith.Injection.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Ktx.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.FreeType.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Core.Memory.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/PsdSharp.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/K4os.Compression.LZ4.Streams.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/IndexRange.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/ISharpZipLib.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Waylith.UnityCompat.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Core.Maths.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Waylith.Windowing.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Localization.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Options.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Slang.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Texture.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/ZstdSharp.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Core.Collections.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Core.Logging.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/System.Diagnostics.EventLog.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.ZLib.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/System.IO.Hashing.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Logging.Console.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.ImGui.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/System.Diagnostics.EventLog.Messages.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/System.Windows.Extensions.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/K4os.Compression.LZ4.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Brutal.Core.Common.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/AssetsTools.NET.Texture.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Assembly-CSharp.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Waylith.VideoDecode.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/K4os.Hash.xxHash.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/System.Security.Cryptography.ProtectedData.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Logging.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.DependencyInjection.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/CommunityToolkit.HighPerformance.dll
+krafs.rimworld.ref/1.7.5031-unstable/ref/net10.0/Microsoft.Extensions.Configuration.Abstractions.dll
+lib.harmony/3.0.0-rc.10/lib/net35/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net6.0/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/netcoreapp3.1/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/netcoreapp3.0/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net472/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net9.0/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net11.0/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net7.0/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net10.0/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net452/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net8.0/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net5.0/0Harmony.dll
+lib.harmony/3.0.0-rc.10/lib/net48/0Harmony.dll
+== built files
+total 36
+drwxr-xr-x 2 runner runner  4096 Dec  8 11:23 .
+drwxr-xr-x 3 runner runner  4096 Dec  8 11:22 ..
+-rw-r--r-- 1 runner runner 25088 Dec  8 11:23 1ITransformable.dll
