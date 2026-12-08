@@ -39,6 +39,12 @@ jobs:
         run: |
           set -o pipefail
           dotnet build Source/AdaptiveStorage/AdaptiveStorage.1.7.csproj -c Release -v:minimal 2>&1 | tee /tmp/adaptivestorage.raw
+      - name: Regression build of the unchanged 1.6 project (output discarded)
+        id: regression16
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          dotnet build Source/AdaptiveStorage/AdaptiveStorage.1.6.csproj -c Release -v:minimal -p:OutDir=/tmp/out-1.6/ 2>&1 | tee /tmp/regression-1.6.raw
       - name: Layout check
         id: layout
         continue-on-error: true
@@ -50,7 +56,7 @@ jobs:
         run: |
           mkdir -p build-logs
           clean() { sed -E "s#$GITHUB_WORKSPACE/##g; s# \[[^]]*\]\$##" "$1" | awk '!seen[$0]++' | head -4000; }
-          for n in itransformable adaptivestorage; do
+          for n in itransformable adaptivestorage regression-1.6; do
             [ -f /tmp/$n.raw ] && clean /tmp/$n.raw > build-logs/$n.txt || echo "no output" > build-logs/$n.txt
           done
           {
@@ -59,8 +65,9 @@ jobs:
             echo "itransformable: ${{ steps.itransformable.outcome }}"
             echo "adaptivestorage: ${{ steps.adaptivestorage.outcome }}"
             echo "layout: ${{ steps.layout.outcome }}"
+            echo "regression-1.6: ${{ steps.regression16.outcome }}"
             echo "== error codes (count, de-duplicated lines)"
-            grep -ohE 'error [A-Z]+[0-9]+' build-logs/itransformable.txt build-logs/adaptivestorage.txt | sort | uniq -c | sort -rn || true
+            grep -ohE 'error [A-Z]+[0-9]+' build-logs/itransformable.txt build-logs/adaptivestorage.txt build-logs/regression-1.6.txt | sort | uniq -c | sort -rn || true
             echo "== restored packages"
             for p in krafs.rimworld.ref lib.harmony rimworld.multiplayerapi krafs.publicizer polysharp; do
               for d in ~/.nuget/packages/$p/*/; do [ -d "$d" ] && echo "$p/$(basename "$d")"; done
@@ -84,4 +91,5 @@ jobs:
         run: |
           [ "${{ steps.itransformable.outcome }}" = "success" ] && \
           [ "${{ steps.adaptivestorage.outcome }}" = "success" ] && \
-          [ "${{ steps.layout.outcome }}" = "success" ]
+          [ "${{ steps.layout.outcome }}" = "success" ] && \
+          [ "${{ steps.regression16.outcome }}" = "success" ]
